@@ -1,4 +1,4 @@
-const CACHE_NAME = 'MMKI-KD-pwa-v2'; // ← naikkan versi
+const CACHE_NAME = 'MMKI-KD-pwa-v3'; // ← naikkan versi
 const urlsToCache = [ '/', '/index.html', '/manifest.json' ];
 
 // 1. Install: simpan file baru ke cache baru
@@ -14,7 +14,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys =>
       Promise.all(
-        keys.filter(key => key !== CACHE_NAME)  // hapus semua cache selain v2
+        keys.filter(key => key !== CACHE_NAME)  // hapus semua cache selain v3
             .map(key => caches.delete(key))
       )
     )
